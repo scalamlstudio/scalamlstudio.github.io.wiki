@@ -1,0 +1,7 @@
+ - 1 to 2 head body Proportion (Megaman-X Ratio)
+ - Can wear different armor
+ - Can build blocks
+ - Can mine blocks by equipping special gear and attack the block
+ - Can attack stuff `with the mouse`
+ - Can eat different foods
+ - Can go left and right and jump `with the keyboard`
