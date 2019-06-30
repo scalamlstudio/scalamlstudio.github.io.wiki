@@ -1,1 +1,3 @@
-Welcome to the scalamlstudio.github.io wiki!
+# Welcome to Scalaml Studio's wiki!
+
+ - Game Idea
