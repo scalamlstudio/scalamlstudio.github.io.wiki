@@ -1,4 +1,4 @@
-# Scalaml Wiki
+# Game Idea
 
 ## The Fallen of Light
 1. Bosses Design
