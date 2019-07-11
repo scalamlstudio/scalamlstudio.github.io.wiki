@@ -2,3 +2,4 @@
 
  - [Game Idea](Game-Idea)
  - [SandBox Logic](SandBox-Logic)
+ - [Design Note](Design-Note)
