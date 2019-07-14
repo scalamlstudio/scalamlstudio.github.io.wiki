@@ -24,3 +24,9 @@
 
  - A high-flying fast-flying monster
  - Laser attack with high-speed high-damage that will burn most stuff
+
+### 5. The Worm
+
+ - Fast digging monster
+ - Control touched rocks and the ground to deal damage
+ - Won't leave the underground normally
