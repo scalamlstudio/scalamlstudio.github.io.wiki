@@ -1,4 +1,4 @@
-# Game Idea
+# Game Design
 
 ## The Fallen of Light
 1. [Bosses Design](Boss-Design)
