@@ -6,3 +6,4 @@
 3. [Sandbox Design](Sandbox-Design)
 4. Other Character Design
 5. Scene Design
+6. [Progression System Design](Progression-System-Design)
